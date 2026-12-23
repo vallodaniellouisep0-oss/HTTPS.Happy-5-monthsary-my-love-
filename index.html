@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy 5th Monthsary My Love ❤️</title>
+
+<style>
+
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080006;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+    overflow-x: hidden;
+}
+
+/* HEADER */
+header {
+    padding: 20px;
+    background: #15000c;
+    border-bottom: 1px solid #ff3475;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    color: #ff6095;
+}
+
+header p {
+    color: pink;
+}
+
+/* MAIN */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* HERO */
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 50px 0;
+    flex-wrap: wrap;
+}
+
+.hero-image {
+    width: 350px;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 20px;
+    border: 3px solid #ff3475;
+    box-shadow: 0 0 25px #ff145b;
+}
+
+.hero-text {
+    text-align: center;
+    max-width: 500px;
+}
+
+.hero-text h1 {
+    font-size: 43px;
+    color: #ff6095;
+    text-shadow: 0 0 20px #ff145b;
+}
+
+.hero-text h2 {
+    font-size: 35px;
+    margin: 15px;
+}
+
+.hero-text p {
+    color: pink;
+    margin: 20px;
+    font-style: italic;
+}
+
+/* BUTTON */
+button {
+    background: linear-gradient(45deg, #ff145b, #ff6095);
+    border: none;
+    padding: 15px 25px;
+    border-radius: 30px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    box-shadow: 0 0 20px #ff145b;
+    transition: .3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+}
+
+.music-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 100;
+}
+
+/* LOVE LETTER */
+.letter {
+    display: none;
+    background: #160711;
+    border: 1px solid #ff3475;
+    border-radius: 20px;
+    padding: 40px;
+    margin: 30px auto;
+    box-shadow: 0 0 25px #ff145b55;
+}
+
+.letter.show {
+    display: block;
+    animation: appear 1s ease;
+}
+
+.letter h2 {
+    color: #ff6095;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.letter p {
+    line-height: 1.9;
+    color: #f8dce6;
+    font-size: 16px;
+    margin-bottom: 22px;
+    text-align: justify;
+}
+
+/* ENDING */
+.ending {
+    text-align: center;
+    border-top: 1px solid #ff3475;
+    margin-top: 35px;
+    padding: 35px 10px;
+}
+
+.ending h2 {
+    color: #ff6095;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.ending p {
+    text-align: center;
+}
+
+.ending h1 {
+    color: #ff4d85;
+    font-size: 35px;
+    margin: 25px 0;
+    text-shadow: 0 0 20px #ff145b;
+}
+
+.big-heart {
+    font-size: 65px;
+    animation: heartbeat 1s infinite;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: pink;
+    line-height: 2;
+}
+
+/* FLOATING HEARTS */
+.heart {
+    position: fixed;
+    bottom: -30px;
+    pointer-events: none;
+    animation: floatUp 6s linear forwards;
+    z-index: 10;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) rotate(0);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE */
+@media(max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hero {
+        padding: 30px 0;
+        gap: 30px;
+    }
+
+    .hero-image {
+        width: 90%;
+    }
+
+    .hero-text h1 {
+        font-size: 32px;
+    }
+
+    .hero-text h2 {
+        font-size: 27px;
+    }
+
+    .letter {
+        padding: 22px;
+    }
+
+    .letter p {
+        font-size: 14px;
+    }
+
+    .ending h1 {
+        font-size: 27px;
+    }
+
+    .ending h2 {
+        font-size: 24px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>♡ My Love ♡</h2>
+    <p>Our 5th Monthsary ❤️</p>
+</header>
+
+<!-- BACKGROUND MUSIC -->
+<audio id="bgMusic" loop>
+    <source src="our-song.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music-btn" id="musicBtn">
+    🎵 Play Our Song
+</button>
+
+<div id="hearts"></div>
+
+<main class="container">
+
+    <!-- WELCOME -->
+    <section class="hero">
+
+        <div class="hero-image">
+            <img src="monthsary.png" alt="Our Special Memory">
+        </div>
+
+        <div class="hero-text">
+
+            <h1>Happy 5th Monthsary!</h1>
+
+            <h2>My Love ❤️🥺</h2>
+
+            <p>Five months... and a lifetime to go.</p>
+
+            <button id="openLetter">
+                💌 Open My Love Letter
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- LOVE LETTER -->
+    <section class="letter" id="letter">
+
+        <h2>To My One and Only Love ❤️</h2>
+
+        <p><b>Happy 5th Monthsary, My Love! ❤️🥺</b></p>
+
+        <p>
+        My love, I don't even know where to begin because there
+        are so many things I want to tell you. Five months may
+        seem short to other people, but for me, these five
+        months mean so much. We've shared happiness, laughter,
+        tears, misunderstandings, and moments that I will
+        forever treasure in my heart.
+        </p>
+
+        <p>
+        Thank you for coming into my life. Thank you for making
+        me feel loved, for being my happiness, and for giving
+        me reasons to smile even on my hardest days. You may
+        not realize it, but your presence means more to me
+        than words could ever explain.
+        </p>
+
+        <p>
+        I'm sorry for the times I've made you sad, for my
+        mistakes, for the moments when I couldn't understand
+        you, and for the times my actions didn't show how much
+        I love you. I'm not a perfect partner, but I promise
+        that I'm willing to learn, grow, and become better
+        for us.
+        </p>
+
+        <p>
+        I know that our relationship won't always be easy.
+        There will be days when we argue, misunderstand each
+        other, or feel tired. But please, when those days come,
+        let's not give up on each other. Let's remember why
+        we started, how far we've come, and how much we mean
+        to one another.
+        </p>
+
+        <p>
+        I don't need a perfect love story. I just want a love
+        story with you. I want to grow with you, achieve our
+        dreams together, experience life's ups and downs, and
+        make countless memories with you. I want to be there
+        when you're happy, and especially when you're hurting.
+        I want to be your safe place, just as I hope you can
+        be mine.
+        </p>
+
+        <p>
+        If I could choose again, among all the people in this
+        world, I would still choose you. Over and over again.
+        Not because everything is perfect, but because you're
+        the person my heart wants to stay with.
+        </p>
+
+        <h2>Happy 5th Monthsary, My Love! ❤️</h2>
+
+        <p>
+        Five months down, and hopefully a lifetime to go.
+        Please don't ever doubt how special you are to me.
+        I may not be able to promise you a perfect future,
+        but I can promise that my heart will always be
+        grateful for you.
+        </p>
+
+        <p>
+        I love you more than these words can explain.
+        Thank you for being part of my life. I hope we never
+        become strangers and that someday, we'll look back
+        at these little moments and smile because we never
+        gave up on us.
+        </p>
+
+        <!-- EMOTIONAL ENDING -->
+        <div class="ending">
+
+            <h2>It's Always You ❤️</h2>
+
+            <p>
+            I don't know what the future holds for us,
+            but one thing I'm sure of is that I want you
+            to be part of it.
+            </p>
+
+            <p>
+            I want to experience everything with you —
+            the beautiful days, the difficult nights,
+            the little arguments, the big achievements,
+            and all the simple moments in between.
+            </p>
+
+            <p>
+            If someday you feel unloved, please come back
+            to this message and remember that there's
+            someone here who is genuinely thankful
+            that you exist.
+            </p>
+
+            <p>
+            Thank you for these five beautiful months,
+            my love. You are not just someone I love;
+            you are someone I pray I never have to lose.
+            </p>
+
+            <h1>I LOVE YOU SO MUCH!</h1>
+
+            <div class="big-heart">❤️</div>
+
+            <h2>My Forever Starts With You. 🥺</h2>
+
+            <p>
+            I may not know how to make forever happen,
+            but if I have the chance, I want my forever
+            to be with you.
+            </p>
+
+            <h2>Happy 5th Monthsary, My Love! ❤️😘</h2>
+
+            <p>
+            It's always you, today, tomorrow,
+            and hopefully forever.
+            </p>
+
+        </div>
+
+    </section>
+
+    <footer>
+        Made with ❤️ for the person I never want to lose.
+        <p>Forever Yours, My Love. 🥺</p>
+    </footer>
+
+</main>
+
+<script>
+
+// OPEN LOVE LETTER
+const openLetter = document.getElementById("openLetter");
+const letter = document.getElementById("letter");
+
+const bgMusic = document.getElementById("bgMusic");
+const musicBtn = document.getElementById("musicBtn");
+
+openLetter.addEventListener("click", async function() {
+
+    letter.classList.add("show");
+
+    openLetter.innerHTML = "❤️ I Love You So Much!";
+
+    letter.scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+    });
+
+    try {
+        await bgMusic.play();
+        musicBtn.innerHTML = "⏸ Pause Our Song";
+    } catch (error) {
+        musicBtn.innerHTML = "🎵 Play Our Song";
+    }
+
+});
+
+// MUSIC PLAY AND PAUSE
+musicBtn.addEventListener("click", async function() {
+
+    if (!bgMusic.paused) {
+
+        bgMusic.pause();
+        musicBtn.innerHTML = "🎵 Play Our Song";
+
+    } else {
+
+        try {
+            await bgMusic.play();
+            musicBtn.innerHTML = "⏸ Pause Our Song";
+        } catch (error) {
+            musicBtn.innerHTML = "🎵 Try Again";
+        }
+
+    }
+
+});
+
+// FLOATING HEARTS
+function createHeart() {
+
+    const heart = document.createElement("div");
+
+    heart.classList.add("heart");
+
+    const symbols = ["❤️", "💕", "💗", "💖", "💘", "🥺"];
+
+    heart.innerHTML =
+        symbols[Math.floor(Math.random() * symbols.length)];
+
+    heart.style.left = Math.random() * 100 + "vw";
+
+    heart.style.fontSize =
+        (15 + Math.random() * 25) + "px";
+
+    heart.style.animationDuration =
+        (4 + Math.random() * 4) + "s";
+
+    document.getElementById("hearts").appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 8000);
+
+}
+
+setInterval(createHeart, 500);
+
+</script>
+
+</body>
+</html>
